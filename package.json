@@ -1,16 +1,13 @@
 {
-  "name": "assignment-2-express",
+  "name": "assignment2-express",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Contacts API using Express 5 and MVC architecture",
+  "main": "src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.0.0"
   }
 }

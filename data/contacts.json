@@ -1,0 +1,38 @@
+[
+  {
+    "id": "contact-002",
+    "name": "Sarah Johnson",
+    "email": "sarah@example.com",
+    "phone": "+77001234568",
+    "group": "friends",
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "contact-003",
+    "name": "Michael Brown",
+    "email": "michael@example.com",
+    "phone": "+77001234569",
+    "group": "work",
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "contact-004",
+    "name": "Emma Wilson",
+    "email": "emma@example.com",
+    "phone": "+77001234570",
+    "group": "family",
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "contact-005",
+    "name": "David Miller",
+    "email": "david@example.com",
+    "phone": "+77001234571",
+    "group": "friends",
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  }
+]
